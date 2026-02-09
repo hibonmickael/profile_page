@@ -1,0 +1,204 @@
+/* =========================
+   RESET CSS – BASE MODERNE
+   ========================= */
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margins */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Improve text rendering */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Fonts defults */
+body, h1,h2,h3,h4,h5,h6 {
+  font-family: "Montserrat", sans-serif
+}
+
+/* Body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+/* Media elements */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Form elements inherit font */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Lists */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+/* Paragraphs */
+p {
+  max-width: 70ch;
+}
+
+/* Buttons */
+.button {
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  background-color: #3ecf8e;
+  color: #020617;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease-out;
+  border: solid 1px #3ecf8e;
+}
+
+.button:hover {
+  background-color: #5dedad;
+  box-shadow: 0 0 5px 3px #000, 0 0 16px 8px rgba(62, 207, 142, 0.3);
+}
+
+/* Remove animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Icons */
+.icon {
+  color: #3ecf8e;
+  font-size: 32px;
+}
+
+.social {
+  margin-top: 24px;
+  gap: 8px;
+  display: grid;
+}
+.social p {
+  width: 100%;
+}
+ul.follow {
+  display: inline-flex;
+  text-align: center;
+  gap: 16px;
+}
+
+.green {
+  color: #3ecf8e;
+}
+
+.beside {
+  display: inline-flex;
+  align-items: center;
+  text-align: left;
+  justify-content: space-between;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.beside .picture {
+  flex: 1;
+  /* width: 50%; */
+}
+
+.beside .description {
+  flex: 1;
+  /* width: 50%; */
+}
+
+.head {
+  margin: 0px auto 32px auto;
+  /* width: 600px; */
+}
+
+
+.sub_div {
+  padding: 0 64px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .beside {
+    display: block;
+    text-align: center;
+  }
+  .beside .picture {
+    max-height: 50vh;
+  }
+  .follow {
+    justify-content: center;
+  }
+  .sub_div {
+    padding: 0 32px 32px 32px;
+  }
+}
+
+@media (max-width: 360px) {
+  h1 {
+    font-size: 24px;
+  }
+  .sub_div {
+    padding: 0px 24px 24px 24px;
+  }
+  .picture {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
